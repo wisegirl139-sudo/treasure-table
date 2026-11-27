@@ -17,7 +17,7 @@ So, I made a mouse macropad as my very first hardware project and my very first 
 
 I still had a few spare components and several PCBs left over, though, and we were a little stumped for ideas for this week. Rather than letting perfectly usable hardware collect dust in a drawer, we decided to give it another life!
 
-We're repurposing the macropad and adapting its firmware so it can act as a controller for navigating the website. It isn't a newly designed part of this project; we're reusing existing hardware and giving it a new purpose. Think of it as a bit of a poor man's treasure: finding something useful in what you already have lying around!
+We're repurposing the macropad and adapting its firmware so it can act as a controller for navigating the website. It isn't a newly designed part of this project; we're reusing existing hardware and giving it a new purpose. Think of it as a bit of a poor man's treasure(get it **treasure** ): finding something useful in what you already have lying around!
 
 The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks like this:
 
