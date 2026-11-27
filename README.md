@@ -39,7 +39,7 @@ Here's how it works.
 
 Press the **up arrow** to jump. Feeling a bit lazy? Just press **K**.
 
-If you're using the macropad, press the top button to jump and the right button to skip to the next page.
+***If you're using the macropad, press the top button to jump and the right button to skip to the next page.***
 
 ## 2. When you crash...
 
@@ -57,7 +57,7 @@ This is what happens when you lose and crash into an obstacle.
 
 Survive 15 obstacles and you'll make it to the next section!
 
-**Q** is the leftmost button on the macropad.
+*****Q** is the leftmost button on the macropad.***
 
 ## 4. The models
 
@@ -78,11 +78,11 @@ You can move the models around and explore the different components.
 
 On certain browsers, the first two models might not be visible due to rendering limitations.
 
-To select a component, hover over the circle and press **M**. M is the middle button on the macropad.
+***To select a component, hover over the circle and press **M**. M is the middle button on the macropad.***
 
 You can also use Q and K to scroll horizontally, and the up and down arrows to scroll vertically.
 
-The macropad layout is:
+The macropad layout in keyboard terms is:
 
 ```text
        UP
