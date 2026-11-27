@@ -34,7 +34,7 @@ Here's how it works.
 ## 1. The opening page
 
 <p align="center">
-  <img src="docs/images/opening-page.png" width="75%" alt="Website opening page" />
+  <img src="treasure-table/docs/images/opening-page.png" width="75%" alt="Website opening page" />
 </p>
 
 Press the **up arrow** to jump. Feeling a bit lazy? Just press **K**.
@@ -44,7 +44,7 @@ Press the **up arrow** to jump. Feeling a bit lazy? Just press **K**.
 ## 2. When you crash...
 
 <p align="center">
-  <img src="docs/images/crash-screen.png" width="65%" alt="Crash screen" />
+  <img src="treasure-table/docs/images/crash-screen.png" width="65%" alt="Crash screen" />
 </p>
 
 This is what happens when you lose and crash into an obstacle.
