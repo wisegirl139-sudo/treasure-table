@@ -13,6 +13,8 @@ The website will let users customise their shelf by picking and placing differen
 
 # Okay, Website and Macropad Time!
 
+The macropad is a bonus controller. Everything on the site also works with a keyboard (see the key guide below), and the firmware isn't flashed yet, so the macropad doesn't work at the moment.
+
 So, I made a mouse macropad as my very first hardware project and my very first Hack Club project. Unfortunately, I soldered it horribly the first time around and made the case too small.
 
 I still had a few spare components and several PCBs left over, though, and we were a little stumped for ideas for this week. Rather than letting perfectly usable hardware collect dust in a drawer, we decided to give it another life!
@@ -20,6 +22,16 @@ I still had a few spare components and several PCBs left over, though, and we we
 We're repurposing the macropad and adapting its firmware so it can act as a controller for navigating the website. It isn't a newly designed part of this project; we're reusing existing hardware and giving it a new purpose. Think of it as a bit of a poor man's treasure(get it **treasure** ): finding something useful in what you already have lying around!
 
 The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks like this:
+
+**Keyboard equivalents for each macropad button:**
+| Macropad button | Keyboard key |
+|---|---|
+| Top | Up arrow (jump) |
+| Left | Q |
+| Middle | M (select) |
+| Right | K |
+| Bottom | Down arrow |
+
 
 <p align="center">
   <img src="image.png" width="35%" alt="The original macropad" />
