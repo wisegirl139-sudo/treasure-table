@@ -35,14 +35,7 @@ The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks 
 | Middle | M (select) |
 | Right | K |
 | Bottom | Down arrow |
-(not claiming design time only assembling and new firmware were done here)
-The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks like this:
 
-<p align="center">
-  <img src="treasure-table/docs/images/macropad.png" width="35%" alt="The original macropad" />
-</p>
-
-(Unfortunately, I'd flash the firmware , but I lost my data cable, so it doesn't work at the moment :()
 
 # Onto the Website!
 
