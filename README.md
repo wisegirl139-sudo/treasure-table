@@ -37,7 +37,6 @@ The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks 
   <img src="image.png" width="35%" alt="The original macropad" />
 </p>
 
-(Unfortunately, I'd flash the firmware , but I lost my data cable, so it doesn't work at the moment :()
 
 # Onto the Website!
 
