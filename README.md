@@ -123,3 +123,5 @@ Finally, you can download your design as a ZIP file, with exports available in e
 The ZIP includes the files needed for your design, as well as a BOM for the non-3D-printed parts.
 
 And that's all! I hope you enjoy playing around with it!
+
+imp!!!!- may not work on certain devices due to web gl renderer limitations , unfortunately idk  how to work around it anymore than this so download file open in vs code and preview index.html there
