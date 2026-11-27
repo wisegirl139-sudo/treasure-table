@@ -1,0 +1,157 @@
+.jacquard-24-regular {
+  font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.cormorant-unicase-light {
+  font-family: "Cormorant Unicase", serif;
+  font-weight: 300;
+  font-style: normal;
+}
+.cormorant-unicase-regular {
+  font-family: "Cormorant Unicase", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body{
+  background-color:#193363;
+  color:  rgb(2, 203, 203);
+  cursor: none;
+}
+h1{
+  font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+}
+#wint{
+  text-align: center;
+  font-family: "Cormorant Unicase", serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: relative;
+  z-index: -1;
+}
+#per{
+  position: absolute;
+  left: 50px;
+  bottom: 75px;
+}
+#game{
+  position: relative;
+  width: 100%;
+  height: 315px;
+  background-image: url(images/path.png);
+  background-repeat: repeat-x;
+  background-size: 851px 315px;
+  z-index: 2;
+}
+#loser{
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #193363d3;
+  z-index: 10;
+  text-align: center;
+  padding-top: 150px;
+  cursor: none;
+}
+#loser h2{
+  font-size: 60px;
+  font-family: "Jacquard 24", system-ui;
+}
+
+#per{
+  position: absolute;
+  left: 50px;
+  bottom: 75px;
+  z-index: 4;
+}
+#rst{
+  font-family: "Cormorant Unicase", serif;
+  font-size: 25px;
+  padding: 12px 30px;
+  background: #e3caab;
+  color: #193363;
+  border: 3px dotted #b8860b;
+  border-radius: 10px;
+  box-shadow: 5px 0px 0px #b8860b;
+  letter-spacing: 1px;
+  cursor: none;
+}
+#rst.getbig{
+  animation: boom 0.5s forwards;
+}
+@keyframes boom{
+  0%{
+    transform: scale(1);
+    opacity: 1;
+  }
+  40%{
+    transform: scale(1.2) rotate(10deg);
+    opacity: 1;
+
+  }
+  100%{
+    transform: scale(10);
+    opacity: 0;
+  }
+}
+#score{
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-family:"Jacquard 24", system-ui;
+  font-size: 25px;
+  z-index: 5;
+  padding: 8px 18px;
+  background: #e3caab;
+  color: #193363;
+  border: 3px solid #a87932;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 4px 4px 0 #6b461f,inset 0 0 0 2px #f5dfb5;
+}
+#win{
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #193363d3;
+  z-index: 20;
+  text-align: center;
+  padding-top: 120px;
+  color: #e3caab;
+  cursor: none;
+}
+#win h2{
+  font-family: "Jacquard 24",system-ui;
+  font-size: 55px;
+}
+#win button{
+  font-family: "Cormorant Unicase",serif;
+  font-size: 22px;
+  margin: 10px;
+  cursor: none;
+  font-weight: 600;
+  color: #2d1902;
+  background: #e3caab;
+  border: 4px solid #a66b38;
+  border-radius: 8px;
+  padding: 14px 24px;
+  box-shadow: 6px 6px 0 #6b461f, inset 0 0 0 2px #f5dfb5;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,background 0.15s ease;
+}
+#q.getbig,#k.getbig{
+  animation: big 0.5s ease ;
+}
+@keyframes big{
+  0%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(1.3)rotate(-3deg);
+  }
+  100%{
+    transform: scale(1);
+  }
+}
