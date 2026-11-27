@@ -24,7 +24,7 @@ We're repurposing the macropad and adapting its firmware so it can act as a cont
 The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks like this:
 (not claiming time for design; any macropad time claimed is either for assembling or writing new firmware )
 <p align="center">
-  <img src="image.png" width="35%" alt="The original macropad" />
+  <img src="treasure-table/docs/images/macropad.png" width="35%" alt="The original macropad" />
 </p>
 
 **Keyboard equivalents for each macropad button:**
