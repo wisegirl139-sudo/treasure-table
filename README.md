@@ -22,7 +22,7 @@ We're repurposing the macropad and adapting its firmware so it can act as a cont
 The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks like this:
 
 <p align="center">
-  <img src="docs/images/macropad.png" width="35%" alt="The original macropad" />
+  <img src="treasure-table/docs/images/macropad.png" width="35%" alt="The original macropad" />
 </p>
 
 (Unfortunately, I'd flash the firmware , but I lost my data cable, so it doesn't work at the moment :()
@@ -52,7 +52,7 @@ This is what happens when you lose and crash into an obstacle.
 ## 3. After 15 obstacles
 
 <p align="center">
-  <img src="docs/images/after-15-obstacles.png" width="65%" alt="Progress after 15 obstacles" />
+  <img src="treasure-table/docs/images/after-15-obstacles.png" width="65%" alt="Progress after 15 obstacles" />
 </p>
 
 Survive 15 obstacles and you'll make it to the next section!
@@ -62,15 +62,15 @@ Survive 15 obstacles and you'll make it to the next section!
 ## 4. The models
 
 <p align="center">
-  <img src="docs/images/model-gallery.png" width="75%" alt="Model selection screen" />
+  <img src="treasure-table/docs/images/model-gallery.png" width="75%" alt="Model selection screen" />
 </p>
 
 After pressing K, you get to this section!
 
 <table align="center">
   <tr>
-    <td width="50%"><img src="docs/images/model-view-1.png" width="100%" alt="Model view 1" /></td>
-    <td width="50%"><img src="docs/images/model-view-2.png" width="100%" alt="Model view 2" /></td>
+    <td width="50%"><img src="treasure-table/docs/images/model-view-1.png" width="100%" alt="Model view 1" /></td>
+    <td width="50%"><img src="treasure-table/docs/images/model-view-2.png" width="100%" alt="Model view 2" /></td>
   </tr>
 </table>
 
@@ -97,7 +97,7 @@ Yes, it spells QMK. And yes, Q holds a special place in my heart. Don't ask.
 ## 5. Customising your shelf
 
 <p align="center">
-  <img src="docs/images/customise-shelf.png" width="75%" alt="Component information and customisation" />
+  <img src="treasure-table/docs/images/customise-shelf.png" width="75%" alt="Component information and customisation" />
 </p>
 
 Once you select a component, its weight and print time are displayed here. Infill settings also affect these values!
@@ -105,7 +105,7 @@ Once you select a component, its weight and print time are displayed here. Infil
 ## 6. Downloading your design
 
 <p align="center">
-  <img src="docs/images/download-options.png" width="75%" alt="Download options" />
+  <img src="treasure-table/docs/images/download-options.png" width="75%" alt="Download options" />
 </p>
 
 Finally, you can download your design as a ZIP file, with exports available in either **3MF or STEP** format.
