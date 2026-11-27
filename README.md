@@ -25,7 +25,7 @@ The firmware is on Oliver's GitHub, and the macropad looks like this:
   <img src="image.png" width="35%" alt="The original macropad" />
 </p>
 
-(Unfortunately, I'd flash the firmware again, but I lost my data cable, so it doesn't work at the moment :()
+(Unfortunately, I'd flash the firmware , but I lost my data cable, so it doesn't work at the moment :()
 
 # Onto the Website!
 
