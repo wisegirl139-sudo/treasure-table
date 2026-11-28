@@ -385,7 +385,7 @@ async function downloadZip(ext){
         let url=URL.createObjectURL(blob);
         let link=document.createElement("a");
         link.href=url;
-        link.download="treasure-table-"+ext+".zip";
+        link.download=ext+".zip";
         link.click();
         URL.revokeObjectURL(url);
         document.getElementById("note").textContent="zip is readyyyy";
