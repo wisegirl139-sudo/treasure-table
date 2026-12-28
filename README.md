@@ -73,7 +73,7 @@ Survive 15 obstacles and you'll make it to the next section!
 ## 4. The models
 
 <p align="center">
-  <img src="treasure-table/docs/images/model-gallery.png" width="75%" alt="Model selection screen" />
+  <img src="docs/images/model-gallery.png" width="75%" alt="Model selection screen" />
 </p>
 
 After pressing K, you get to this section!
