@@ -23,7 +23,7 @@ I still had a few spare components and several PCBs left over, though, and we we
 We're repurposing the macropad and adapting its firmware so it can act as a controller for navigating the website. It isn't a newly designed part of this project; we're reusing existing hardware and giving it a new purpose. Think of it as a bit of a poor man's treasure(get it **treasure** ): finding something useful in what you already have lying around!
 
 The firmware is on Oliver's (peak firmware guy ) GitHub, and the macropad looks like this:
-(not claiming time for design; any macropad time claimed is either for assembling or writing new firmware )
+(not claiming time for design or build acc)
 <p align="center">
   <img src="docs/images/macropad.png" width="35%" alt="The original macropad" />
 </p>
